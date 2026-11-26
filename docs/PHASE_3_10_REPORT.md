@@ -300,7 +300,29 @@ back visually before being accepted.
 
 ---
 
-## 15. Commands used
+## 15. Commit
+
+| Field                        | Value                                                                                                                                                                                |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Branch                       | `master`                                                                                                                                                                             |
+| Submission commit            | `8b55304` — `BreatheWise AI 2.0 — submission build (Phases 0–3.10)`                                                                                                                  |
+| Content                      | 425 files, 85,689 insertions; screenshots 8.8 MB, `public/` 189 kB                                                                                                                   |
+| Excluded by `.gitignore`     | `.cache/`, `.next/`, `node_modules/`, `coverage/`, `playwright-report/`, `test-results/`, `.env`, `.env.local`, `*.log`, `ref/*.png`, `*.tsbuildinfo`, `tests/ai/results/`           |
+| Secrets scan                 | the only `AIza…` strings in the tree are the deliberate dummies `AIza-not-a-real-key` in `tests/unit/{ai-client,ai-telemetry}.test.ts`; `.env.example` carries names only, no values |
+| Remote / push / tag / deploy | none                                                                                                                                                                                 |
+
+A `.gitattributes` pins `* text=auto eol=lf` so a Windows and a Linux checkout agree, and marks the
+PNGs binary. A second, documentation-only commit follows this one to record the hash itself; no code
+differs between them.
+
+`npm run verify` was executed as one command after the tree was final and exited **0**, running
+prettier → eslint → tsc → honesty chain → 969 tests → coverage → build → bundle scan → eval. Note
+that `format:check` now covers `prettier --check .` (respecting `.prettierignore`), so `docs/` and the
+JSON datasets are checked too, which is what `AGENTS.md` §8 claims.
+
+---
+
+## 16. Commands used
 
 ```bash
 export TMP="D:/urban-air-quality-assistant/.cache/tmp"

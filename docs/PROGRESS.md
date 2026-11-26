@@ -124,7 +124,8 @@ dev-server lab figure, not a field number), **R-81** (the privacy suite bounds w
 
 ### Git
 
-One initial commit after every gate passed: `.gitignore` verified to exclude `.cache/`, `.next/`,
+Submission commit **`8b55304`** on `master` (425 files, 85,689 insertions), tree clean, followed by a
+documentation-only commit that records this hash. One initial commit after every gate passed: `.gitignore` verified to exclude `.cache/`, `.next/`,
 `node_modules/`, `coverage/`, `playwright-report/`, `test-results/`, `.env*` and `*.log`; a secrets scan found only
 the deliberate dummy `AIza-not-a-real-key` strings in unit tests; no remote, no push, no tag, no deploy.
 
